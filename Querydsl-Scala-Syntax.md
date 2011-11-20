@@ -35,6 +35,9 @@
     Order.select("date(created_at) as ordered_date, sum(price) as    total_price").group("date(created_at)").having("sum(price) > ?", 100)
     Order.groupBy(_.created_at)having(_.price.sum() > 100).select(Order.created_at, Order.price.sum())
 
-    // join
+    // join to many
     Category.joins(:posts)
-    Category.joinToMany(Post)
+    Category.joinToMany(Post) // Querydsl
+
+    // join to one
+    User.joinToOne(Company)
