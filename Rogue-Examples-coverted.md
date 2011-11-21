@@ -1,3 +1,5 @@
+Some examples how Rogue queries could be expressed with Querydsl with the coming Querydsl scala syntax :
+
     // Rogue
     Checkin where (_.venueid eqs id)
       and (_.userid eqs mayor.id)
