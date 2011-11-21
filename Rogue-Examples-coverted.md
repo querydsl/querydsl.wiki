@@ -16,7 +16,6 @@ Some examples how Rogue queries could be expressed with Querydsl with the coming
       modify (_.role_type setTo RoleType.manager)
       upsertOne()
 
-source of examples : http://engineering.foursquare.com/2011/01/21/rogue-a-type-safe-scala-dsl-for-querying-mongodb/
     // ?!?
 
     // Rogue
@@ -33,3 +32,5 @@ source of examples : http://engineering.foursquare.com/2011/01/21/rogue-a-type-s
 
     // Querydsl
     Venue.where(_.venuename startsWith("Starbucks").where(_.mayour in(1234,5678))
+
+source of examples : http://engineering.foursquare.com/2011/01/21/rogue-a-type-safe-scala-dsl-for-querying-mongodb/
