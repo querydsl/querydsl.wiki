@@ -1,5 +1,3 @@
-Spring Data and Querydsl
-
 Main projects
 * Spring Data JPA - Querydsl support
 * Spring Data Mongodb - Querydsl support
