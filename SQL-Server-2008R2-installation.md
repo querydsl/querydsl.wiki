@@ -20,7 +20,7 @@ Enable TCP/IP access for 127.0.0.1 with port 1433
 
 Disable Windows Firewall
 
-Enable portforwarding 1433->1433 on VirtualBox
+Enable portforwarding 1433->1433 and 1434->1434 on VirtualBox
 
 References
 * http://www.sqlpanda.com/2013/02/microsoft-sql-server-2008r2-vm-with.html
