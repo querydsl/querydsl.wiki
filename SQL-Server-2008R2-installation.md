@@ -22,6 +22,8 @@ Disable Windows Firewall
 
 Enable portforwarding 1433->1433 and 1434->1434 on VirtualBox
 
+Run all updates via Windows Update
+
 References
 * http://www.sqlpanda.com/2013/02/microsoft-sql-server-2008r2-vm-with.html
 * http://www.sqlpanda.com/2011/10/virtual-box-with-microsoft-windows.html
