@@ -1,4 +1,3 @@
-
 ```
 Geometry
   Point
@@ -90,20 +89,30 @@ Polygon
   ST_InteriorRingN(aposition: Integer): LineString
 
 PolyhedralSurface
-  TODO
+  ST_Geometries(): Surface[]
+  NumSurfaces(): Integer
+  SURFACE(aposition: Integer): Surface
 
 GeometryCollection
-  TODO  
+  ST_NumGeometries(): Integer
+  ST_GeometryN(aposition: Integer): Geometry
 
 MultiPoint
-  TODO
-
-MultiCurve
-  TODO
+  none
+  
+MultiCurve  
+  ST_IsClosed(): Integer
+  ST_Length(): Double
+  ST_Length(aunit: String): Double
 
 MultiLineString
-  TODO
+  override ST_Geometries(): LineString[]
+  override ST_Geometries(ageometryarray: Geometry[]): MultiLineString
 
 MultiSurface
-  TODO
+  ST_Centroid(): Point
+  ST_PointOnSurface(): Point
+  ST_Area(): Double
+  ST_Area(aunit: String): Double
+  override ST_Geometries(): Surface[]
 ```
