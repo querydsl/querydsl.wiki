@@ -1,21 +1,21 @@
 ```
-Geometry
-  Point
-  Curve
-    LineString
+Geometry (1.1) - JTS
+  Point (1.1) - JTS
+  Curve (1.1)
+    LineString (1.1) - JTS
       Line
       LinearRing
-  Surface
-    Polygon
+  Surface (1.1)
+    Polygon (1.1) - JTS
       Triangle
     PolyhedralSurface
       TIN
-  GeometryCollection
-    MultiSurface
-      MultiPolygon
-    MultiCurve
-      MultiLineString
-    MultiPoint
+  GeometryCollection (1.1) - JTS
+    MultiSurface (1.1) - JTS
+      MultiPolygon (1.1)
+    MultiCurve (1.1) - JTS
+      MultiLineString (1.1)
+    MultiPoint (1.1) - JTS
 ```
 
 methods
