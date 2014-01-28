@@ -1,3 +1,25 @@
+SQL/MM
+
+```
+Geometry
+  Surface
+    CurvePolygon
+      Polygon
+  Curve
+    LineString
+    CircularString
+    CompoundCurve
+  Point
+  GeomCollection
+    MultiSurface
+      MultiPolygon
+    MultiCurve
+      MultiLineString
+    MultiPoint
+```
+
+SFS 1.2.1
+
 ```
 Geometry (1.1) - JTS
   Point (1.1) - JTS
