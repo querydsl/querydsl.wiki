@@ -14,7 +14,7 @@ Geometry (1.1) - JTS
     MultiSurface (1.1) - JTS
       MultiPolygon (1.1)
     MultiCurve (1.1) - JTS
-      MultiLineString (1.1)
+      MultiLineString (1.1) - JTS
     MultiPoint (1.1) - JTS
 ```
 
