@@ -2,14 +2,14 @@ SQL/MM
 
 ```
 Geometry
-  Surface
-    CurvePolygon
-      Polygon
+  Point
   Curve
     LineString
     CircularString
     CompoundCurve
-  Point
+  Surface
+    CurvePolygon
+      Polygon
   GeomCollection
     MultiSurface
       MultiPolygon
