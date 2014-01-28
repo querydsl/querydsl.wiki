@@ -18,7 +18,7 @@ Geometry
     MultiPoint
 ```
 
-SFS 1.2.1
+SFS 1.2.1 
 
 ```
 Geometry (1.1) - JTS
@@ -39,6 +39,8 @@ Geometry (1.1) - JTS
       MultiLineString (1.1) - JTS
     MultiPoint (1.1) - JTS
 ```
+
+JTS supports only a subset of v1.1
 
 methods
 
