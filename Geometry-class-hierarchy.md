@@ -21,23 +21,23 @@ Geometry
 SFS 1.2.1 
 
 ```
-Geometry (1.1) - JTS
-  Point (1.1) - JTS
+Geometry (1.1) - jts, geolatte
+  Point (1.1) - jts, geolatte
   Curve (1.1)
-    LineString (1.1) - JTS
+    LineString (1.1) - jts, geolatte
       Line
-      LinearRing
+      LinearRing - geolatte
   Surface (1.1)
-    Polygon (1.1) - JTS
+    Polygon (1.1) - jts, geolatte
       Triangle
-    PolyhedralSurface
+    PolyhedralSurface - geolatte
       TIN
-  GeometryCollection (1.1) 
+  GeometryCollection (1.1) - jts, geolatte
     MultiSurface (1.1) 
-      MultiPolygon (1.1) - JTS
+      MultiPolygon (1.1) - jts, geolatte
     MultiCurve (1.1) 
-      MultiLineString (1.1) - JTS
-    MultiPoint (1.1) - JTS
+      MultiLineString (1.1) - jts, geolatte
+    MultiPoint (1.1) - jts, geolatte
 ```
 
 JTS supports only a subset of v1.1
