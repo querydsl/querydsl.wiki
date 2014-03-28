@@ -1,6 +1,6 @@
 The Querydsl roadmap is community driven and the issues and goals mentioned here are up for discussion.
 
-## 3.*
+### 3.*
 
 Goals
 * More RDBMS integrations
@@ -10,7 +10,7 @@ Goals
 
 Issues https://github.com/mysema/querydsl/issues?labels=feature&page=1&state=open
 
-## 4.0
+### 4.0
 
 Goals
 * better Java 8 support
