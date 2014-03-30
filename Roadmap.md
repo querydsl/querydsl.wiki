@@ -1,5 +1,10 @@
 The Querydsl roadmap is community driven and the issues and goals mentioned here are up for discussion.
 
+### 3.4
+
+Goals
+* Spatial support
+
 ### 3.*
 
 Goals
