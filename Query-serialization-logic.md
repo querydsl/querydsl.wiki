@@ -1,7 +1,7 @@
 The main functionality of Querydsl is to map a query model into an underlying query, execute it, and return the results. This page summarizes how and where the query transformation is defined for various modules.
 
 The String based serializations (JPA, JDO and SQL) share common superclasses for the serialization logic
-* Operation templates https://github.com/mysema/querydsl/blob/master/querydsl-core/src/main/java/com/mysema/query/types/Templates.java
+* Operation templates [Templates](https://github.com/mysema/querydsl/blob/master/querydsl-core/src/main/java/com/mysema/query/types/Templates.java)
 * Serialization https://github.com/mysema/querydsl/blob/master/querydsl-core/src/main/java/com/mysema/query/support/SerializerBase.java 
 
 other serialization logic (e.g. Lucene and Mongodb) are based on custom Expression visitors
