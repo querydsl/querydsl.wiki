@@ -4,6 +4,7 @@ General
 
 Development
 
+* [Expression types](https://github.com/mysema/querydsl/wiki/Expression-types)
 * [Query serialization logic](https://github.com/mysema/querydsl/wiki/Query-serialization-logic)
 
 Spatial
