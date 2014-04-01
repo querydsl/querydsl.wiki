@@ -6,6 +6,10 @@ Development
 
 * [Query serialization logic](https://github.com/mysema/querydsl/wiki/Query-serialization-logic)
 
+Spatial
+
+* [Geometry class hierarchy](https://github.com/mysema/querydsl/wiki/Geometry-class-hierarchy)
+
 Database installation
 
 * [SQL Server 2008R2 installation](https://github.com/mysema/querydsl/wiki/SQL-Server-2008R2-installation)
