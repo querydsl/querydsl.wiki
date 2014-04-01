@@ -4,6 +4,8 @@ The String based serializations (JPA, JDO and SQL) share common superclasses for
 * Operation templates https://github.com/mysema/querydsl/blob/master/querydsl-core/src/main/java/com/mysema/query/types/Templates.java
 * Serialization https://github.com/mysema/querydsl/blob/master/querydsl-core/src/main/java/com/mysema/query/support/SerializerBase.java 
 
+other serialization logic (e.g. Lucene and Mongodb) are based on custom Expression visitors
+
 ### collections
 
 String based serialization
