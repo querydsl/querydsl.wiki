@@ -4,6 +4,7 @@ General
 
 Development
 
+* [Contributing](https://github.com/mysema/querydsl/wiki/Contributing)
 * [Expression types](https://github.com/mysema/querydsl/wiki/Expression-types)
 * [Query serialization logic](https://github.com/mysema/querydsl/wiki/Query-serialization-logic)
 
