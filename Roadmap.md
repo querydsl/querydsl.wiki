@@ -3,11 +3,12 @@ The Querydsl roadmap is community driven and the issues and goals mentioned here
 ### 3.4
 
 Goals
-* Spatial support
+* Spatial support (SQL module)
 
 ### 3.*
 
 Goals
+* Hibernate Spatial Support
 * More RDBMS integrations
 * Advanced SQL features
 * Full JPA 2.1 support
