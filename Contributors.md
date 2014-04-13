@@ -1,29 +1,29 @@
 Based on 13.04.2014, order by descending amount of commits
 
-https://github.com/timowest
-https://github.com/ponzao
-https://github.com/mangolas
-https://github.com/jendap
-https://github.com/cowwoc
-https://github.com/jstaffans
-https://github.com/ssaarela
-https://github.com/oehme
-https://github.com/msiedlarek
-https://github.com/jtsay362
-https://github.com/TuomasKiviaho
-https://github.com/balazs-zsoldos
-https://github.com/pellaton
-https://github.com/rocketraman
-https://github.com/renataogarcia
-https://github.com/matthewadams
-https://github.com/hceylan
-https://github.com/Shredder121
-https://github.com/anthony-o
-https://github.com/john7doe
-https://github.com/lefou
-https://github.com/fbiville
-https://github.com/yanaga
-https://github.com/nithril
-https://github.com/fanste
-https://github.com/beenokle
-https://github.com/panga
+* https://github.com/timowest
+* https://github.com/ponzao
+* https://github.com/mangolas
+* https://github.com/jendap
+* https://github.com/cowwoc
+* https://github.com/jstaffans
+* https://github.com/ssaarela
+* https://github.com/oehme
+* https://github.com/msiedlarek
+* https://github.com/jtsay362
+* https://github.com/TuomasKiviaho
+* https://github.com/balazs-zsoldos
+* https://github.com/pellaton
+* https://github.com/rocketraman
+* https://github.com/renataogarcia
+* https://github.com/matthewadams
+* https://github.com/hceylan
+* https://github.com/Shredder121
+* https://github.com/anthony-o
+* https://github.com/john7doe
+* https://github.com/lefou
+* https://github.com/fbiville
+* https://github.com/yanaga
+* https://github.com/nithril
+* https://github.com/fanste
+* https://github.com/beenokle
+* https://github.com/panga
