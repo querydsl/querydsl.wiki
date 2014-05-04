@@ -3,3 +3,6 @@ Contribute to the Querydsl development via pull requests.  If the pull request i
 For more info about pull requests visit https://help.github.com/articles/using-pull-requests
 
 This blog post provides also a good overview of this contribution practice http://spring.io/blog/2010/12/21/social-coding-in-spring-projects
+
+Querydsl release versioning complies to semantic versioning principles defined here http://semver.org/. Therefore by default changes are expected to be backwards compatible. If you provide changes that are not backwards compatible your pull request will be considered for the next major release.
+
