@@ -2,7 +2,7 @@ The SQLQuery populates a QueryMetadata instance via a QueryMixin class. When the
 
 The following parts of the QueryMetadata class are used in the serialization process:
 
-*WITH*
+**WITH**
 * metadata.getFlags() (where Position.WITH)
 
 * metadata.getFlags() (where Position.START)
