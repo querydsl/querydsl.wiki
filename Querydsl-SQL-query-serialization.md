@@ -1,4 +1,6 @@
-The serialization of Querydsl SQL serializes Querydsl queries into SQL Select queries by serializing the following parts of the QueryMetadata in this order:
+The SQLQuery populates a QueryMetadata instance via a QueryMixin class. When the query is populated it is serialized inot an SQL query string and bindings using the SQLSerializer class.
+
+The following parts of the QueryMetadata class are used in the serialization process:
 
 WITH
 * metadata.getFlags() (where Position.WITH)
