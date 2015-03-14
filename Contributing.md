@@ -9,6 +9,7 @@ Querydsl release versioning complies to semantic versioning principles defined h
 ## Pull request merge preconditions
 
 Before merging a pull request the following conditions should be met
+* PR is not labeled with progress
 * Travis build passes
 * accepted by someone else than the committer
 * has been publicly available for at least 2 days
