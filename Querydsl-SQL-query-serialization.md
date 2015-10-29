@@ -1,4 +1,4 @@
-The SQLQuery populates a QueryMetadata instance via a QueryMixin class. When the query is populated it is serialized inot an SQL query string and bindings using the SQLSerializer class.
+The SQLQuery populates a QueryMetadata instance via a QueryMixin class. When the query is populated it is serialized into a SQL query string and bindings using the SQLSerializer class.
 
 The following parts of the QueryMetadata class are used in the serialization process:
 
